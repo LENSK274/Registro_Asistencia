@@ -1,0 +1,16 @@
+C:\Users\amvda\source\repos\Registro_Asistencia\Registro_Asistencia\bin\Debug\Registro_Asistencia.exe.config
+C:\Users\amvda\source\repos\Registro_Asistencia\Registro_Asistencia\bin\Debug\Registro_Asistencia.exe
+C:\Users\amvda\source\repos\Registro_Asistencia\Registro_Asistencia\bin\Debug\Registro_Asistencia.pdb
+C:\Users\amvda\source\repos\Registro_Asistencia\Registro_Asistencia\obj\Debug\Registro_Asistencia.csproj.AssemblyReference.cache
+C:\Users\amvda\source\repos\Registro_Asistencia\Registro_Asistencia\obj\Debug\Registro_Asistencia.FrmAsistencias.resources
+C:\Users\amvda\source\repos\Registro_Asistencia\Registro_Asistencia\obj\Debug\Registro_Asistencia.FrmCursos.resources
+C:\Users\amvda\source\repos\Registro_Asistencia\Registro_Asistencia\obj\Debug\Registro_Asistencia.FrmDocentes.resources
+C:\Users\amvda\source\repos\Registro_Asistencia\Registro_Asistencia\obj\Debug\Registro_Asistencia.FrmEstudiantes.resources
+C:\Users\amvda\source\repos\Registro_Asistencia\Registro_Asistencia\obj\Debug\Registro_Asistencia.FrmLogin.resources
+C:\Users\amvda\source\repos\Registro_Asistencia\Registro_Asistencia\obj\Debug\Registro_Asistencia.FrmMenu.resources
+C:\Users\amvda\source\repos\Registro_Asistencia\Registro_Asistencia\obj\Debug\Registro_Asistencia.Properties.Resources.resources
+C:\Users\amvda\source\repos\Registro_Asistencia\Registro_Asistencia\obj\Debug\Registro_Asistencia.csproj.GenerateResource.cache
+C:\Users\amvda\source\repos\Registro_Asistencia\Registro_Asistencia\obj\Debug\Registro_Asistencia.csproj.CoreCompileInputs.cache
+C:\Users\amvda\source\repos\Registro_Asistencia\Registro_Asistencia\obj\Debug\Registro_Asistencia.exe
+C:\Users\amvda\source\repos\Registro_Asistencia\Registro_Asistencia\obj\Debug\Registro_Asistencia.pdb
+C:\Users\amvda\source\repos\Registro_Asistencia\Registro_Asistencia\obj\Debug\Registro_Asistencia.exe.config
